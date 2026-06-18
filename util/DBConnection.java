@@ -6,9 +6,9 @@ public class DBConnection {
      private static final String URL =
             "jdbc:mysql://localhost:3306/Banking_system";
 
-    private static final String USERNAME = "root";
+    private static final String USERNAME = "Your_userName";
 
-    private static final String PASSWORD = "Kamlesh@2002";
+    private static final String PASSWORD = "Your_password";
 
     public static Connection getConnection() {
 
